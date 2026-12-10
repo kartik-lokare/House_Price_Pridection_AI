@@ -10,6 +10,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-Random%20Forest-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![Tests](https://github.com/kartik-lokare/House_Price_Pridection_AI/actions/workflows/tests.yml/badge.svg)](https://github.com/kartik-lokare/House_Price_Pridection_AI/actions)
 
 **[🚀 Try the Live App](https://house-price-pridection-frontend.onrender.com)**
 
@@ -170,8 +171,8 @@ house-price-prediction/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/kartik-lokare/House_Price_Pridection_AI.git
+cd House_Price_Pridection_AI
 
 # 2. Build and start both services
 docker compose up --build
@@ -299,11 +300,11 @@ Contributions, issues and feature requests are welcome! Feel free to open an [is
 
 ## 👤 Author
 
-**Your Name**
+**Kartik Lokare**
 
-- 💼 LinkedIn: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- 🐙 GitHub: [@your-username](https://github.com/your-username)
-- 📧 Email: your.email@example.com
+- 💼 LinkedIn: [linkedin.com/in/kartik-lokare](https://www.linkedin.com/in/kartik-lokare)
+- 🐙 GitHub: [@kartik-lokare](https://github.com/kartik-lokare)
+- 📧 Email: kartiklokare8@gmail.com
 
 ---
 
