@@ -3,4 +3,8 @@ uvicorn[standard]==0.56.0
 pandas==3.1.2
 numpy==2.5.5
 scikit-learn==1.9.0
+<<<<<<< HEAD
 pydantic==2.14.4
+=======
+pydantic==2.14.4
+>>>>>>> c1be2aa198a10b34da250cabdc3d48c6233c276a

@@ -27,21 +27,21 @@ with st.form("prediction_form"):
     with col1:
 
         rooms = st.number_input(
-            "Rooms (scaled)",
+            "Rooms",
             min_value=1,
             max_value=16,
             value=4
         )
 
         distance = st.number_input(
-            "Distance (scaled)",
+            "Distance",
             min_value=0.0,
             max_value=48.1,
             value=2.5
         )
 
         postcode = st.number_input(
-            "Postcode (scaled)",
+            "Postcode",
             min_value=3000,
             max_value=3978,
             value=3067
@@ -50,14 +50,14 @@ with st.form("prediction_form"):
     with col2:
 
         landsize = st.number_input(
-            "Landsize (scaled)",
+            "Landsize",
             min_value=0,
             max_value=433014,
             value=120
         )
 
         bathroom = st.number_input(
-            "Bathroom (scaled)",
+            "Bathroom",
             min_value=0,
             max_value=12,
             value=1
