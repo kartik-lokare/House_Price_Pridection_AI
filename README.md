@@ -271,13 +271,12 @@ Every `git push` to the main branch triggers an automatic rebuild and redeploy.
 
 ## 📸 Screenshots
 
-<!-- Add your screenshots to a /screenshots folder and uncomment the lines below -->
-<!--
+
 <p align="center">
   <img src="screenshots/app-home.png" width="45%" alt="Home page">
   <img src="screenshots/app-prediction.png" width="45%" alt="Prediction result">
 </p>
--->
+
 
 ---
 
